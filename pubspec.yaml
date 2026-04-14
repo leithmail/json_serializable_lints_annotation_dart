@@ -1,0 +1,7 @@
+name: json_serializable_lints_annotation
+version: 0.0.1
+description: Annotations for json_serializable_lints Dart analyzer plugin.
+homepage: https://github.com/leithmail/json_serializable_lints_annotation_dart
+
+environment:
+  sdk: ^3.0.0

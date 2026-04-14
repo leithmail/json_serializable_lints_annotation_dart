@@ -1,0 +1,3 @@
+class RequireFromJson {
+  const RequireFromJson();
+}
