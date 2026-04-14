@@ -1,0 +1,2 @@
+# json_serializable_lints_annotation_dart
+Annotations for json_serializable_lints Dart analyzer plugin
